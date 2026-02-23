@@ -1,0 +1,18 @@
+name: zhixue_llm
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - flask
+  - pillow
+  - pytesseract
+  - pdf2image
+  - opencv
+  - psycopg2-binary
+  - requests
+
+  - pip:
+      - werkzeug
